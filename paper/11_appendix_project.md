@@ -37,6 +37,7 @@ and seven questions the speaker must be able to answer:
 | 12 Nov | This paper |
 | 19 Nov | Meeting with the supervisor: embeddings approach confirmed; requested a short explanation of how an MLP works with a visual of the trained network, and a clear statement that Shapley values describe the model, not the real world |
 | 21 Nov | Final slides: MLP overview, network with real activations (Run 8), "why not the weights", "model, not the world", a prepared audience question |
+| 24 Nov | Station map with true positions, QR codes to the repositories, slide on the use of AI in the project |
 | 1 Dec | Talk |
 
 ## B.3 Decisions
